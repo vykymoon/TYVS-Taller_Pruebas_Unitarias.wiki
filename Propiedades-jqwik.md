@@ -29,7 +29,8 @@ Como el Registry ya está completo, todo pasa en verde. Para ver el
 shrinking comenté las tres líneas de R5 en Registry.java, corrí
 todoMenorDeEdadEsRechazado, y después restauré el código.
 
-![Contraejemplo reducido](jqwik-contraejemplo-reducido.png)
+
+<img width="373" height="340" alt="Screenshot 2026-09-06 231134" src="https://github.com/user-attachments/assets/6db25dda-0978-4841-9d14-f73381a17f24" />
 
 La entrada original era nombre "iUEDEKNWh", id 696, edad 2, FEMALE. La
 redujo a nombre vacío, id 1, edad 0, MALE.
