@@ -30,7 +30,8 @@ Se corre con:
 
 mvn test-compile org.pitest:pitest-maven:mutationCoverage
 
-![Reporte de PIT](pit-reporte-mutacion.png)
+
+<img width="1019" height="400" alt="pit-reporte-mutacion" src="https://github.com/user-attachments/assets/708aa015-c730-4db6-bf0c-80add940ebb0" />
 
 Mutation score global: 92% (22 de 24), sobre el mínimo de 60%. El
 paquete domain.service, donde están las reglas, quedó en 100%.
