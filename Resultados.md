@@ -1,7 +1,6 @@
 # Resultados
 
 ## Cobertura (JaCoCo)
-## Cobertura (JaCoCo)
 
 Corriendo mvn clean verify se genera el reporte de cobertura.
 
