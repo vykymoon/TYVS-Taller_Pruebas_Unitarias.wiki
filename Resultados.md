@@ -19,5 +19,28 @@ límite exacto `edad = 0`. Se agregó la prueba
 del mutador de 75% a 100%, y el score global de 88% a 92%.
 
 ## Mutación (PIT)
-*(Pendiente: Nicolas debe pegar aquí el mutation score global final,
-con captura de `target/pit-reports/index.html`)*
+
+## Mutación (PIT)
+
+PIT mete defectos artificiales en el código y vuelve a correr las
+pruebas. Si siguen en verde, ese mutante sobrevivió y significa que
+nadie estaba verificando ese comportamiento.
+
+Se corre con:
+
+mvn test-compile org.pitest:pitest-maven:mutationCoverage
+
+![Reporte de PIT](pit-reporte-mutacion.png)
+
+Mutation score global: 92% (22 de 24), sobre el mínimo de 60%. El
+paquete domain.service, donde están las reglas, quedó en 100%.
+
+Ningún mutante sobrevivió. Los 2 que faltan aparecen como NO_COVERAGE:
+ninguna prueba ejecuta esa línea, así que PIT no puede evaluarlos. Están
+en los getters de Person, sobre todo getName, que ninguna regla usa
+porque registerVoter solo mira id, edad y alive.
+
+El 92% ya se había alcanzado con shouldReturnUnderageWhenAgeIsZero. Mis
+propiedades no subieron el número porque ya no quedaban mutantes vivos.
+
+Cobertura JaCoCo: pendiente. Mutation score: 92%.
