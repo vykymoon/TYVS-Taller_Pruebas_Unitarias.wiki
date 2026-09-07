@@ -1,9 +1,16 @@
 # Resultados
 
 ## Cobertura (JaCoCo)
-*(Pendiente: Tiffany debe pegar aquí el % de cobertura global y de
-dominio, con captura de `target/site/jacoco/index.html`, corriendo
-`mvn clean verify`)*
+## Cobertura (JaCoCo)
+
+Corriendo mvn clean verify se genera el reporte de cobertura.
+
+
+<img width="1121" height="204" alt="Screenshot 2026-09-07 002134" src="https://github.com/user-attachments/assets/2e832c0e-3a2b-48fc-8079-2b48b72319bb" />
+
+La cobertura total del proyecto quedó en 95%, con 100% en el paquete
+domain.service, que es donde está la lógica de Registry. Las ramas
+quedaron en 100%.
 
 ## Gestión de defectos
 
